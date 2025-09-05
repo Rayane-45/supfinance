@@ -9,6 +9,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  output: "export",      // <-- ajoute cette ligne
+  trailingSlash: true,   // <-- utile pour GitHub Pages
 }
 
 export default nextConfig
